@@ -11,7 +11,7 @@ Train Tracker is an advanced train tracking application powered by the YOLOv8 AI
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Vedant-Pai/train-tracker.git
+   git clone https://github.com/VEDANT-PAI/Train-Tracker-React.git
    cd train-tracker
    ```
 2. Install dependencies:
