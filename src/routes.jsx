@@ -8,7 +8,7 @@ export const routes = [
   },
   {
     name: "github",
-    path: "https://github.com/Vedant-Pai/train-tracker",
+    path: "https://github.com/VEDANT-PAI/Train-Tracker-React",
   },
 ];
 
