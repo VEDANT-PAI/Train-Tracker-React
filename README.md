@@ -23,6 +23,7 @@ Train Tracker is an advanced train tracking application powered by the YOLOv8 AI
 1. Start the development server:
    ```bash
    npm start
+   npm run dev
    ```
 2. Open your browser and go to `http://localhost:3000`
 
