@@ -43,7 +43,7 @@ export function HomePage() {
       {/* Hero Section */}
       <section className="bg-rail-navy relative overflow-hidden text-white">
         <img
-          src="/img/train-hero.jpg"
+          src={`${import.meta.env.BASE_URL}img/train-hero.jpg`}
           alt="Modern high-speed passenger train moving along curved railway tracks at dusk"
           className="absolute inset-0 h-full w-full object-cover opacity-35"
         />

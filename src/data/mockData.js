@@ -60,7 +60,7 @@ export const DETECTION_SCENES = [
     id: "yard-daylight",
     title: "Trackside Yard Approach",
     subtitle: "Daylight CCTV perspective • 1344 × 756",
-    image: "/img/trackside-camera.jpg",
+    image: `${import.meta.env.BASE_URL}img/trackside-camera.jpg`,
     alt: "Daylight trackside railway CCTV camera view of an electric locomotive and coaches",
     detections: [
       {
@@ -85,7 +85,7 @@ export const DETECTION_SCENES = [
     id: "dusk-corridor",
     title: "High-Speed Dusk Corridor",
     subtitle: "Curved mainline telemetry • 1344 × 756",
-    image: "/img/train-hero.jpg",
+    image: `${import.meta.env.BASE_URL}img/train-hero.jpg`,
     alt: "High-speed passenger train moving along curved railway tracks at dusk",
     detections: [
       {
