@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-rail-navy: #0f2942;
+  --color-rail-steel: #1e3a5f;
+  --color-signal-amber: #d97706;
+  --color-signal-emerald: #059669;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}

@@ -1,30 +1,26 @@
-import { Routes, Route, Navigate } from "react-router-dom";
-import { Navbar } from "./components/Navbar";
-import { Home } from "./pages/home";
+import React from "react";
+import { Navigate, Route, Routes } from "react-router-dom";
+import { Footer } from "@/components/Footer";
+import { Navbar } from "@/components/Navbar";
+import { DemoPage } from "@/pages/DemoPage";
+import { DocsPage } from "@/pages/DocsPage";
+import { HomePage } from "@/pages/HomePage";
 
 function App() {
-  const routes = [
-    {
-      name: "home",
-      path: "/home",
-      element: <Home />,
-    },
-    {
-      name: "github",
-      path: "https://github.com/VEDANT-PAI/Train-Tracker-React",
-    },
-  ];
-
   return (
-    <>
-      <div className="container absolute left-2/4 z-10 mx-auto -translate-x-2/4 p-4">
-        <Navbar routes={routes} />
+    <div className="flex min-h-screen flex-col bg-stone-50 text-slate-900">
+      <Navbar />
+      <div className="flex-1">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/demo" element={<DemoPage />} />
+          <Route path="/docs" element={<DocsPage />} />
+          <Route path="/home" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
       </div>
-      <Routes>
-        <Route path="/home" element={<Home />} />
-        <Route path="*" element={<Navigate to="/home" replace />} />
-      </Routes>
-    </>
+      <Footer />
+    </div>
   );
 }
 
